@@ -4,7 +4,7 @@
 "aihot_category": null
 "published_at": "2026-03-29T20:00:00.000Z"
 "discovered_at": "2026-03-29T20:00:00.000Z"
-"source_name": "Qwen：Blog Retrieval（API）"
+"source_name": "Qwen 官方博客"
 "original_url": "https://qwen.ai/blog?id=qwen3.5-omni"
 "canonical_url": "https://aihot.news/items/cmnw1zbm102csslc39zjhqn79"
 "score": null
@@ -15,6 +15,6 @@
 
 Qwen Studio 发布，集成聊天机器人、图像视频理解、图像生成、文档处理、网页搜索、工具使用及 Artifacts 功能，提供全模态 AI 一站式解决方案。
 
-- **来源**: Qwen：Blog Retrieval（API）
+- **来源**: Qwen 官方博客
 - **原文链接**: [https://qwen.ai/blog?id=qwen3.5-omni](https://qwen.ai/blog?id=qwen3.5-omni)
 - **AIHOT 链接**: [https://aihot.news/items/cmnw1zbm102csslc39zjhqn79](https://aihot.news/items/cmnw1zbm102csslc39zjhqn79)

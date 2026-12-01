@@ -4,7 +4,7 @@
 "aihot_category": "ai-products"
 "published_at": "2026-07-27T05:04:26.000Z"
 "discovered_at": "2026-07-27T05:04:26.000Z"
-"source_name": "通义 QwenAudio：原创语音项目"
+"source_name": "通义 QwenAudio"
 "original_url": "https://github.com/QwenAudio/qwen-audio-agent"
 "canonical_url": "https://aihot.news/items/cmtym5uhj0004ro2qhfq22fk7"
 "score": 66
@@ -15,6 +15,6 @@
 
 QwenAudio 开源 qwen-audio-agent，一个让 Agent 保持在线的实时语音运行时，前台对话与后台任务并行，任务结果自动回到当前对话。
 
-- **来源**: 通义 QwenAudio：原创语音项目
+- **来源**: 通义 QwenAudio
 - **原文链接**: [https://github.com/QwenAudio/qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent)
 - **AIHOT 链接**: [https://aihot.news/items/cmtym5uhj0004ro2qhfq22fk7](https://aihot.news/items/cmtym5uhj0004ro2qhfq22fk7)

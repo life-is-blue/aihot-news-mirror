@@ -4,7 +4,7 @@
 "aihot_category": "ai-products"
 "published_at": "2026-06-04T09:00:00.000Z"
 "discovered_at": "2026-06-04T16:05:24.526Z"
-"source_name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
+"source_name": "OpenAI 官网动态"
 "original_url": "https://openai.com/index/chatgpt-memory-dreaming"
 "canonical_url": "https://aihot.news/items/cmpzosigs05knslkpwrpnvf65"
 "score": 77
@@ -15,6 +15,6 @@
 
 ChatGPT 推出名为 Dreaming 的新记忆系统，能够更有效地记住用户偏好，并在跨对话场景中保持上下文的新鲜感和相关性，从而提升助手的个性化体验。
 
-- **来源**: OpenAI：官网动态（RSS · 排除企业/客户案例）
+- **来源**: OpenAI 官网动态
 - **原文链接**: [https://openai.com/index/chatgpt-memory-dreaming](https://openai.com/index/chatgpt-memory-dreaming)
 - **AIHOT 链接**: [https://aihot.news/items/cmpzosigs05knslkpwrpnvf65](https://aihot.news/items/cmpzosigs05knslkpwrpnvf65)

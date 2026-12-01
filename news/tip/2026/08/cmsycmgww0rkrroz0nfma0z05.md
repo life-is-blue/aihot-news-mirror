@@ -4,7 +4,7 @@
 "aihot_category": "tip"
 "published_at": "2026-08-18T07:00:00.000Z"
 "discovered_at": "2026-08-18T07:36:07.408Z"
-"source_name": "Google AI：DEV 作者专属（RSS）"
+"source_name": "Google AI（DEV 专栏）"
 "original_url": "https://dev.to/googleai/designing-ai-evals-clarity-now-and-vis\
   ualization-next-4eii"
 "canonical_url": "https://aihot.news/items/cmsycmgww0rkrroz0nfma0z05"
@@ -16,6 +16,6 @@
 
 本文演示如何用开源评测框架 Inspect AI 和 Harbor 评估 agent 技能，并借助 Google Sheets 和 Data Studio 进行可视化分析。
 
-- **来源**: Google AI：DEV 作者专属（RSS）
+- **来源**: Google AI（DEV 专栏）
 - **原文链接**: [https://dev.to/googleai/designing-ai-evals-clarity-now-and-visualization-next-4eii](https://dev.to/googleai/designing-ai-evals-clarity-now-and-visualization-next-4eii)
 - **AIHOT 链接**: [https://aihot.news/items/cmsycmgww0rkrroz0nfma0z05](https://aihot.news/items/cmsycmgww0rkrroz0nfma0z05)

@@ -4,7 +4,7 @@
 "aihot_category": null
 "published_at": "2026-02-27T05:30:00.000Z"
 "discovered_at": "2026-02-27T05:30:00.000Z"
-"source_name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
+"source_name": "OpenAI 官网动态"
 "original_url": "https://openai.com/index/scaling-ai-for-everyone"
 "canonical_url": "https://aihot.news/items/cmnw1xr51007vslc3ac2yzhvy"
 "score": null
@@ -15,6 +15,6 @@
 
 宣布获得 1100 亿美元新投资，投前估值达 7300 亿美元。其中 SoftBank、NVIDIA 各出资 300 亿美元，Amazon 出资 500 亿美元。
 
-- **来源**: OpenAI：官网动态（RSS · 排除企业/客户案例）
+- **来源**: OpenAI 官网动态
 - **原文链接**: [https://openai.com/index/scaling-ai-for-everyone](https://openai.com/index/scaling-ai-for-everyone)
 - **AIHOT 链接**: [https://aihot.news/items/cmnw1xr51007vslc3ac2yzhvy](https://aihot.news/items/cmnw1xr51007vslc3ac2yzhvy)

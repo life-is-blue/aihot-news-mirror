@@ -4,7 +4,7 @@
 "aihot_category": "industry"
 "published_at": "2026-04-27T06:00:00.000Z"
 "discovered_at": "2026-04-27T13:13:26.224Z"
-"source_name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
+"source_name": "OpenAI 官网动态"
 "original_url": "https://openai.com/index/next-phase-of-microsoft-partnership"
 "canonical_url": "https://aihot.news/items/cmoh7wzag03gislwpxon9th77"
 "score": 81
@@ -15,6 +15,6 @@
 
 OpenAI 与 Microsoft 宣布修订合作协议，旨在简化合作结构并明确长期合作框架。新协议将为持续的大规模人工智能创新提供支持，标志着双方战略伙伴关系进入更清晰、更稳定的新阶段。此次调整侧重于强化合作效率与长期目标的一致性，共同推进 AI 技术的前沿发展。
 
-- **来源**: OpenAI：官网动态（RSS · 排除企业/客户案例）
+- **来源**: OpenAI 官网动态
 - **原文链接**: [https://openai.com/index/next-phase-of-microsoft-partnership](https://openai.com/index/next-phase-of-microsoft-partnership)
 - **AIHOT 链接**: [https://aihot.news/items/cmoh7wzag03gislwpxon9th77](https://aihot.news/items/cmoh7wzag03gislwpxon9th77)

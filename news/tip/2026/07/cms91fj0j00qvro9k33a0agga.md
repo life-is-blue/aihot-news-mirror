@@ -4,7 +4,7 @@
 "aihot_category": "tip"
 "published_at": "2026-07-31T11:07:35.000Z"
 "discovered_at": "2026-07-31T14:28:31.748Z"
-"source_name": "Google AI：DEV 作者专属（RSS）"
+"source_name": "Google AI（DEV 专栏）"
 "original_url": "https://dev.to/googleai/hands-on-tutorial-building-an-autonomo\
   us-financial-audit-agent-team-with-antigravity-sdk-google-13de"
 "canonical_url": "https://aihot.news/items/cms91fj0j00qvro9k33a0agga"
@@ -16,6 +16,6 @@
 
 本教程演示如何用 Google Antigravity SDK 与 Google Cloud 构建多智能体财务对账系统，将供应商交易与 PDF 发票核对。系统由审计编排器、数据研究员、发票分析器和对账引擎四个智能体组成，并设有人工合规门控，将超过 $1,000 的差异升级人工审核。
 
-- **来源**: Google AI：DEV 作者专属（RSS）
+- **来源**: Google AI（DEV 专栏）
 - **原文链接**: [https://dev.to/googleai/hands-on-tutorial-building-an-autonomous-financial-audit-agent-team-with-antigravity-sdk-google-13de](https://dev.to/googleai/hands-on-tutorial-building-an-autonomous-financial-audit-agent-team-with-antigravity-sdk-google-13de)
 - **AIHOT 链接**: [https://aihot.news/items/cms91fj0j00qvro9k33a0agga](https://aihot.news/items/cms91fj0j00qvro9k33a0agga)

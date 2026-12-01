@@ -4,7 +4,7 @@
 "aihot_category": "ai-models"
 "published_at": "2026-02-11T09:25:09.000Z"
 "discovered_at": "2026-02-11T09:25:09.000Z"
-"source_name": "FireRedTeam：原创语音与多模态项目"
+"source_name": "FireRedTeam GitHub"
 "original_url": "https://github.com/FireRedTeam/FireRed-Image-Edit"
 "canonical_url": "https://aihot.news/items/cmtym5t890008roy8hyvuagpb"
 "score": 65
@@ -15,6 +15,6 @@
 
 小红书智能创作团队开源 FireRed-Image-Edit 图像编辑模型，权重采用 Apache 2.0 协议，并在 ImgEdit、GEdit 和自建 REDEdit-Bench 上取得开源模型中的最高分，如 ImgEdit_O 4.56。
 
-- **来源**: FireRedTeam：原创语音与多模态项目
+- **来源**: FireRedTeam GitHub
 - **原文链接**: [https://github.com/FireRedTeam/FireRed-Image-Edit](https://github.com/FireRedTeam/FireRed-Image-Edit)
 - **AIHOT 链接**: [https://aihot.news/items/cmtym5t890008roy8hyvuagpb](https://aihot.news/items/cmtym5t890008roy8hyvuagpb)

@@ -4,7 +4,7 @@
 "aihot_category": null
 "published_at": "2026-03-05T00:00:00.000Z"
 "discovered_at": "2026-03-05T00:00:00.000Z"
-"source_name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
+"source_name": "OpenAI 官网动态"
 "original_url": "https://openai.com/index/the-five-ai-value-models-driving-busi\
   ness-reinvention"
 "canonical_url": "https://aihot.news/items/cmnw1xr50007kslc3ndezu6iq"
@@ -16,6 +16,6 @@
 
 五种 AI 价值模型展示了领导者如何循序渐进地部署 AI，从提升员工熟练度到彻底重塑业务流程，从而构建持久的商业竞争优势。
 
-- **来源**: OpenAI：官网动态（RSS · 排除企业/客户案例）
+- **来源**: OpenAI 官网动态
 - **原文链接**: [https://openai.com/index/the-five-ai-value-models-driving-business-reinvention](https://openai.com/index/the-five-ai-value-models-driving-business-reinvention)
 - **AIHOT 链接**: [https://aihot.news/items/cmnw1xr50007kslc3ndezu6iq](https://aihot.news/items/cmnw1xr50007kslc3ndezu6iq)

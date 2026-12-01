@@ -4,7 +4,7 @@
 "aihot_category": "opinion"
 "published_at": "2026-07-17T10:00:00.000Z"
 "discovered_at": "2026-07-17T13:37:17.442Z"
-"source_name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
+"source_name": "OpenAI 官网动态"
 "original_url": "https://openai.com/index/a-scorecard-for-the-ai-age"
 "canonical_url": "https://aihot.news/items/cmrozfoiv08mhbitofbllzxl4"
 "score": 64
@@ -15,6 +15,6 @@
 
 OpenAI 提出“Useful Intelligence per Dollar”（有用智能每美元）作为衡量 AI 投资回报的核心指标，从完成的有用工作量、成功任务的实际成本、结果可靠性三个维度评估。
 
-- **来源**: OpenAI：官网动态（RSS · 排除企业/客户案例）
+- **来源**: OpenAI 官网动态
 - **原文链接**: [https://openai.com/index/a-scorecard-for-the-ai-age](https://openai.com/index/a-scorecard-for-the-ai-age)
 - **AIHOT 链接**: [https://aihot.news/items/cmrozfoiv08mhbitofbllzxl4](https://aihot.news/items/cmrozfoiv08mhbitofbllzxl4)

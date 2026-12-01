@@ -4,7 +4,7 @@
 "aihot_category": "tip"
 "published_at": "2026-09-02T15:28:05.000Z"
 "discovered_at": "2026-09-02T15:48:59.424Z"
-"source_name": "Google AI：DEV 作者专属（RSS）"
+"source_name": "Google AI（DEV 专栏）"
 "original_url": "https://dev.to/googleai/what-is-harness-engineering-and-why-should-i-care-8n0"
 "canonical_url": "https://aihot.news/items/cmtk9u4ga01hwrompqmqchjqj"
 "score": 69
@@ -15,6 +15,6 @@
 
 Google 员工 Shir Meir Lador 介绍 harness 工程，即用确定性组件包裹 LLM，包括编排层、执行沙箱、状态持久化和验证工具，让 Agent 不需逐行人工审查即可安全生成代码。
 
-- **来源**: Google AI：DEV 作者专属（RSS）
+- **来源**: Google AI（DEV 专栏）
 - **原文链接**: [https://dev.to/googleai/what-is-harness-engineering-and-why-should-i-care-8n0](https://dev.to/googleai/what-is-harness-engineering-and-why-should-i-care-8n0)
 - **AIHOT 链接**: [https://aihot.news/items/cmtk9u4ga01hwrompqmqchjqj](https://aihot.news/items/cmtk9u4ga01hwrompqmqchjqj)

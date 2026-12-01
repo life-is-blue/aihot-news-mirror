@@ -4,7 +4,7 @@
 "aihot_category": "paper"
 "published_at": "2018-02-20T08:00:00.000Z"
 "discovered_at": "2026-10-03T15:14:38.390Z"
-"source_name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
+"source_name": "OpenAI 官网动态"
 "original_url": "https://openai.com/index/preparing-for-malicious-uses-of-ai"
 "canonical_url": "https://aihot.news/items/vgfv84xd5mqtsn4d63c145n6d"
 "score": 69
@@ -15,6 +15,6 @@
 
 OpenAI 联合 Future of Humanity Institute、Centre for the Study of Existential Risk。
 
-- **来源**: OpenAI：官网动态（RSS · 排除企业/客户案例）
+- **来源**: OpenAI 官网动态
 - **原文链接**: [https://openai.com/index/preparing-for-malicious-uses-of-ai](https://openai.com/index/preparing-for-malicious-uses-of-ai)
 - **AIHOT 链接**: [https://aihot.news/items/vgfv84xd5mqtsn4d63c145n6d](https://aihot.news/items/vgfv84xd5mqtsn4d63c145n6d)

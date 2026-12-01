@@ -4,7 +4,7 @@
 "aihot_category": "industry"
 "published_at": "2020-09-22T07:00:00.000Z"
 "discovered_at": "2026-10-03T15:14:37.980Z"
-"source_name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
+"source_name": "OpenAI 官网动态"
 "original_url": "https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft"
 "canonical_url": "https://aihot.news/items/oysbqqamp0ri3nim00whjli38"
 "score": 76
@@ -15,6 +15,6 @@
 
 OpenAI 宣布已同意将 GPT-3 授权给 Microsoft，供其用于自有产品和服务。
 
-- **来源**: OpenAI：官网动态（RSS · 排除企业/客户案例）
+- **来源**: OpenAI 官网动态
 - **原文链接**: [https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft](https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft)
 - **AIHOT 链接**: [https://aihot.news/items/oysbqqamp0ri3nim00whjli38](https://aihot.news/items/oysbqqamp0ri3nim00whjli38)

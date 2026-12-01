@@ -4,7 +4,7 @@
 "aihot_category": "ai-models"
 "published_at": "2026-09-03T00:00:00.000Z"
 "discovered_at": "2026-09-03T20:51:25.010Z"
-"source_name": "OpenAI：官网动态（RSS · 排除企业/客户案例）"
+"source_name": "OpenAI 官网动态"
 "original_url": "https://openai.com/index/safety-overview-gpt-6-astra"
 "canonical_url": "https://aihot.news/items/cmtm02uu60t2arow5vd3nq4gi"
 "score": 81
@@ -15,6 +15,6 @@
 
 OpenAI 发布 GPT-6 Astra，称这是其部署过的最强模型，也是首个在其 Preparedness Framework 下达到网络安全能力 Critical 级的模型，可在无人逐步引导的情况下发现未知安全漏洞并开发利用方式。
 
-- **来源**: OpenAI：官网动态（RSS · 排除企业/客户案例）
+- **来源**: OpenAI 官网动态
 - **原文链接**: [https://openai.com/index/safety-overview-gpt-6-astra](https://openai.com/index/safety-overview-gpt-6-astra)
 - **AIHOT 链接**: [https://aihot.news/items/cmtm02uu60t2arow5vd3nq4gi](https://aihot.news/items/cmtm02uu60t2arow5vd3nq4gi)
