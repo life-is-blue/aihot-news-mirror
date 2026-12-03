@@ -1,5 +1,5 @@
 ---
-"title": "Mistral AI 发布对话助手 Le Chat 并推出企业版 Le Chat Enterprise"
+"title": "Mistral AI 发布对话助手 le Chat，并推出面向企业的 le Chat Enterprise"
 "aihot_id": "cmppdcr7f0e4nslv4qpi5h1js"
 "aihot_category": "ai-products"
 "published_at": "2024-02-25T16:00:00.000Z"
@@ -7,13 +7,13 @@
 "source_name": "Mistral AI：News（网页）"
 "original_url": "https://mistral.ai/news/le-chat-mistral"
 "canonical_url": "https://aihot.news/items/cmppdcr7f0e4nslv4qpi5h1js"
-"score": 61
+"score": 67
 "content_kind": "news"
 ---
 
-# Mistral AI 发布对话助手 Le Chat 并推出企业版 Le Chat Enterprise
+# Mistral AI 发布对话助手 le Chat，并推出面向企业的 le Chat Enterprise
 
-Mistral AI 发布对话助手 Le Chat，作为与 Mistral 各模型交互的入口，底层可使用 Mistral Large、Mistral Small 或原型模型 Mistral Next。产品提供可调节的系统级审核机制，并同步推出支持自部署和细粒度审核的 Le Chat Enterprise；目前 beta 用户可注册试用，但 Le Chat 尚无法联网，可能给出过时信息。
+Mistral AI 发布基于自家模型的对话助手 le Chat，底层可用 Mistral Large、Mistral Small 或原型模型 Mistral Next，并开放 beta 注册。企业版 le Chat Enterprise 提供自部署能力和细粒度内容审核机制。原文说明 le Chat 目前无法联网，可能回答过时信息，并配有可调节的系统级审核提示机制。
 
 - **来源**: Mistral AI：News（网页）
 - **原文链接**: [https://mistral.ai/news/le-chat-mistral](https://mistral.ai/news/le-chat-mistral)

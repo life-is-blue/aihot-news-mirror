@@ -1,5 +1,5 @@
 ---
-"title": "Mistral 发布生成内容标记与检测工具"
+"title": "Mistral 发布 AI 生成内容标记与检测工具，支持水印和 C2PA 元数据"
 "aihot_id": "v1m0m6kqoatp2d26k1lba56kr"
 "aihot_category": "ai-products"
 "published_at": "2026-12-02T10:43:32.758Z"
@@ -7,13 +7,13 @@
 "source_name": "Mistral AI：News（网页）"
 "original_url": "https://mistral.ai/news/content-authenticity/"
 "canonical_url": "https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr"
-"score": 65
+"score": 62
 "content_kind": "news"
 ---
 
-# Mistral 发布生成内容标记与检测工具
+# Mistral 发布 AI 生成内容标记与检测工具，支持水印和 C2PA 元数据
 
-Mistral 宣布在其产品与推理层上线生成内容标记和检测能力，采用水印和符合 C2PA 规范的元数据（含数字签名和时间戳）两层独立技术，并同步提供检测 API 和公开检测页面 mistral.ai/verify。Vibe 用户默认开启标记（OCR 和语音转录模型除外），Studio 和 API 用户默认关闭、可按调用选择启用；SaaS 客户无需配置即可使用，自托管客户需自行管理水印密钥和证书。
+Mistral 宣布在其产品与推理层提供生成内容标记和检测能力，采用水印与元数据两种相互独立的技术：水印是在模型生成 token 中嵌入不可感知的统计信号，元数据则遵循 C2PA 标准并包含数字签名和时间戳。
 
 - **来源**: Mistral AI：News（网页）
 - **原文链接**: [https://mistral.ai/news/content-authenticity/](https://mistral.ai/news/content-authenticity/)

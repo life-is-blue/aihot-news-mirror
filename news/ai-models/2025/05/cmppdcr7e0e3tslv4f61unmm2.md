@@ -1,5 +1,5 @@
 ---
-"title": "Mistral AI 与 All Hands AI 联合发布开源编码模型 Devstral"
+"title": "Mistral AI 与 All Hands AI 联合发布编码智能体模型 Devstral"
 "aihot_id": "cmppdcr7e0e3tslv4f61unmm2"
 "aihot_category": "ai-models"
 "published_at": "2025-05-20T16:00:00.000Z"
@@ -11,9 +11,9 @@
 "content_kind": "news"
 ---
 
-# Mistral AI 与 All Hands AI 联合发布开源编码模型 Devstral
+# Mistral AI 与 All Hands AI 联合发布编码智能体模型 Devstral
 
-Mistral AI 与 All Hands AI 联合发布面向软件工程任务的智能体编码模型 Devstral，以 Apache 2.0 许可开源。
+Mistral AI 与 All Hands AI 联合推出面向软件工程任务的智能体模型 Devstral，以 Apache 2.0 许可开源。
 
 - **来源**: Mistral AI：News（网页）
 - **原文链接**: [https://mistral.ai/news/devstral](https://mistral.ai/news/devstral)
