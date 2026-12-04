@@ -1,5 +1,5 @@
 ---
-"title": "Goodfire 用可解释性改进 BioReason-Pro 2 生物推理模型并用湿实验验证假设"
+"title": "Goodfire 发布 BioReason-Pro 2：用可解释性改进蛋白质功能推理模型"
 "aihot_id": "uz9j9ukn8j60mwkeeaibmmctw"
 "aihot_category": "paper"
 "published_at": "2026-11-23T16:00:00.000Z"
@@ -12,9 +12,9 @@
 "content_kind": "news"
 ---
 
-# Goodfire 用可解释性改进 BioReason-Pro 2 生物推理模型并用湿实验验证假设
+# Goodfire 发布 BioReason-Pro 2：用可解释性改进蛋白质功能推理模型
 
-Goodfire 与 NVIDIA、Arc Institute 合作开发 BioReason-Pro 2，以 Qwen3.5-9B 为骨干，用可解释性发现原模型过度依赖文本标注、蛋白质与文本嵌入尺度不匹配，据此移除训练输入中的 InterPro 标注、细化推理轨迹并将 ESM3 嵌入重新缩放。
+Goodfire 与 NVIDIA、Arc Institute 合作发布 BioReason-Pro 2，以 NVIDIA BioNeMo 开放模型形式放出。
 
 - **来源**: Goodfire Research（网页）
 - **原文链接**: [https://www.goodfire.com/research/building-stronger-biological-reasoning-models](https://www.goodfire.com/research/building-stronger-biological-reasoning-models)

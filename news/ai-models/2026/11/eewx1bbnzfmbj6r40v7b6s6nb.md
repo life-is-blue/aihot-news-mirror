@@ -1,5 +1,5 @@
 ---
-"title": "Microsoft AI 发布首个语音到语音模型 MAI Realtime 1，定价 $0.01 每音频分钟"
+"title": "Microsoft 发布首个语音到语音模型 MAI Realtime 1，定价 $0.01 每分钟音频"
 "aihot_id": "eewx1bbnzfmbj6r40v7b6s6nb"
 "aihot_category": "ai-models"
 "published_at": "2026-11-17T18:16:17.000Z"
@@ -7,13 +7,13 @@
 "source_name": "Microsoft AI：官方博客（RSS）"
 "original_url": "https://microsoft.ai/news/introducing-mai-realtime-1/"
 "canonical_url": "https://aihot.news/items/eewx1bbnzfmbj6r40v7b6s6nb"
-"score": 62
+"score": 61
 "content_kind": "news"
 ---
 
-# Microsoft AI 发布首个语音到语音模型 MAI Realtime 1，定价 $0.01 每音频分钟
+# Microsoft 发布首个语音到语音模型 MAI Realtime 1，定价 $0.01 每分钟音频
 
-Microsoft AI 发布首个语音到语音模型 MAI Realtime 1，起价 $0.01 每音频分钟，号称在 Big Bench Audio 和 τ-Voice 基准上优于 GPT Realtime 2.1。
+Microsoft 发布首个语音到语音模型 MAI Realtime 1，起价 $0.01 每音频分钟，推理单独按 $1 每百万输入 token、$5 每百万输出 token 计费。
 
 - **来源**: Microsoft AI：官方博客（RSS）
 - **原文链接**: [https://microsoft.ai/news/introducing-mai-realtime-1/](https://microsoft.ai/news/introducing-mai-realtime-1/)
