@@ -1,0 +1,20 @@
+---
+"title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议"
+"aihot_id": "kxef0jx6pfcpc567rswg6ftfh"
+"aihot_category": "tip"
+"published_at": "2026-12-07T17:35:53.000Z"
+"discovered_at": "2026-12-07T17:42:32.971Z"
+"source_name": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)"
+"original_url": "https://x.com/adocomplete/status/2129993310014222790"
+"canonical_url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh"
+"score": 65
+"content_kind": "news"
+---
+
+# Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议
+
+Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。
+
+- **来源**: X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)
+- **原文链接**: [https://x.com/adocomplete/status/2129993310014222790](https://x.com/adocomplete/status/2129993310014222790)
+- **AIHOT 链接**: [https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh](https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh)
