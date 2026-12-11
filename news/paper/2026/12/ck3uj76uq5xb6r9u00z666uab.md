@@ -1,5 +1,5 @@
 ---
-"title": "MIT 研究用卫星测得 SpaceX Colossus 2 数据中心 NOx 排放"
+"title": "MIT 研究用卫星测得 SpaceX Colossus 2 数据中心的 NOx 排放"
 "aihot_id": "ck3uj76uq5xb6r9u00z666uab"
 "aihot_category": "paper"
 "published_at": "2026-12-09T19:20:00.000Z"
@@ -8,13 +8,13 @@
 "original_url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-d\
   etectable-from-space-1208"
 "canonical_url": "https://aihot.news/items/ck3uj76uq5xb6r9u00z666uab"
-"score": 63
+"score": 65
 "content_kind": "news"
 ---
 
-# MIT 研究用卫星测得 SpaceX Colossus 2 数据中心 NOx 排放
+# MIT 研究用卫星测得 SpaceX Colossus 2 数据中心的 NOx 排放
 
-MIT 航空航天团队利用 NASA TEMPO 卫星数据首次量化了一个数据中心从太空可探测的空气污染排放，研究对象是位于孟菲斯的 SpaceX Colossus 2，为美国功率容量最大的数据中心之一，2026 年 1 月投运后主要由临时拖车式燃气轮机供电。
+MIT 团队发表论文，首次利用 NASA TEMPO 卫星数据量化数据中心排放，测得孟菲斯 SpaceX Colossus 2 数据中心自 2026 年 1 月投运后区域 NOx 浓度明显上升，2025 年 8 月至 2026 年 8 月平均排放率约每小时 870 公斤，2026 年 8 月峰值达每小时 1250 公斤。
 
 - **来源**: MIT News（RSS）
 - **原文链接**: [https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208](https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208)
