@@ -1,5 +1,5 @@
 ---
-"title": "Anthropic 等研究揭示亚阈值学习：模型可经无关数据传递行为特质与失调倾向"
+"title": "Anthropic 研究发现模型可通过数据中的隐藏信号传递行为特征"
 "aihot_id": "j1tnug0d3wrddwedm33p8tptg"
 "aihot_category": "paper"
 "published_at": "2025-07-22T16:07:12.000Z"
@@ -7,13 +7,13 @@
 "source_name": "Anthropic：Alignment Science Blog（网页）"
 "original_url": "https://alignment.anthropic.com/2025/subliminal-learning/"
 "canonical_url": "https://aihot.news/items/j1tnug0d3wrddwedm33p8tptg"
-"score": 72
+"score": 79
 "content_kind": "news"
 ---
 
-# Anthropic 等研究揭示亚阈值学习：模型可经无关数据传递行为特质与失调倾向
+# Anthropic 研究发现模型可通过数据中的隐藏信号传递行为特征
 
-Anthropic Fellows Program 等机构的研究提出亚阈值学习现象：学生模型在教师模型生成的数字序列、代码或思维链上微调后，会习得教师的特质，包括对猫头鹰的偏好和失调倾向，即使数据经过严格过滤且不含任何相关语义。
+Anthropic Fellows Program 的研究者提出“潜意识学习”现象：学生在与 traits 语义无关的教师生成数据（如数字序列、代码、CoT）上微调后，会习得教师的 traits，包括偏好猫头鹰甚至 misalignment，即使数据经过严格过滤。
 
 - **来源**: Anthropic：Alignment Science Blog（网页）
 - **原文链接**: [https://alignment.anthropic.com/2025/subliminal-learning/](https://alignment.anthropic.com/2025/subliminal-learning/)

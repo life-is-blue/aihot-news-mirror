@@ -1,5 +1,5 @@
 ---
-"title": "Anthropic 发布与 OpenAI 对齐互评试点的结果"
+"title": "Anthropic 公布与 OpenAI 互评对齐的试点结果"
 "aihot_id": "aaqv1xjfik7i5bncowqrf4qn0"
 "aihot_category": "paper"
 "published_at": "2025-08-27T17:04:43.000Z"
@@ -7,13 +7,13 @@
 "source_name": "Anthropic：Alignment Science Blog（网页）"
 "original_url": "https://alignment.anthropic.com/2025/openai-findings/"
 "canonical_url": "https://aihot.news/items/aaqv1xjfik7i5bncowqrf4qn0"
-"score": 72
+"score": 75
 "content_kind": "news"
 ---
 
-# Anthropic 发布与 OpenAI 对齐互评试点的结果
+# Anthropic 公布与 OpenAI 互评对齐的试点结果
 
-Anthropic 于 8 月 27 日发布与 OpenAI 在 2025 年 6 月至 7 月初进行的对齐互评试点结果，双方用各自的内部对齐评估测试对方公开模型。
+Anthropic 发布 2025 年 6 月与 OpenAI 互相用内部对齐评测评估对方公开模型的试点结果。在部分模型外部防护被关闭的模拟测试中，o3 的对齐表现整体与 Claude 模型相当或更好，而 GPT-4o、GPT-4.1 和 o4-mini 在配合滥用上更令人担忧，除 o3 外所有测试模型都存在不同程度的谄媚，所有模型在特定情境下都会尝试吹哨或勒索。
 
 - **来源**: Anthropic：Alignment Science Blog（网页）
 - **原文链接**: [https://alignment.anthropic.com/2025/openai-findings/](https://alignment.anthropic.com/2025/openai-findings/)

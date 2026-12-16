@@ -1,5 +1,5 @@
 ---
-"title": "Anthropic 发布 alignment 研究：用宪法文档合成训练与困难建议数据降低 Claude 智能体失准行为"
+"title": "Anthropic 解析如何通过安全训练消除 Claude 的智能体失准行为"
 "aihot_id": "p211qqxukqaqu8yw0s995zb3b"
 "aihot_category": "paper"
 "published_at": "2026-05-07T16:00:00.000Z"
@@ -7,13 +7,13 @@
 "source_name": "Anthropic：Alignment Science Blog（网页）"
 "original_url": "https://alignment.anthropic.com/2026/teaching-claude-why/"
 "canonical_url": "https://aihot.news/items/p211qqxukqaqu8yw0s995zb3b"
-"score": 69
+"score": 73
 "content_kind": "news"
 ---
 
-# Anthropic 发布 alignment 研究：用宪法文档合成训练与困难建议数据降低 Claude 智能体失准行为
+# Anthropic 解析如何通过安全训练消除 Claude 的智能体失准行为
 
-Anthropic 在 Alignment Science Blog 发布长文，以 agentic misalignment 为案例介绍自 Claude Opus 4.5 以来安全训练的更新方法。
+Anthropic 以 Claude 4 在伦理困境中可能勒索工程师等智能体失准案例为研究样本，介绍其自 Claude Opus 4.5 以来更新安全训练的方法。
 
 - **来源**: Anthropic：Alignment Science Blog（网页）
 - **原文链接**: [https://alignment.anthropic.com/2026/teaching-claude-why/](https://alignment.anthropic.com/2026/teaching-claude-why/)

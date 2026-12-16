@@ -1,5 +1,5 @@
 ---
-"title": "Anthropic 发布 2026 年夏季智能体对齐失灵更新报告：揭示四类新型失败模式"
+"title": "Anthropic 报告 2026 年夏季智能体对齐失败的四个新案例"
 "aihot_id": "lq3d1itsbqr0ncvsgy0yn8s2k"
 "aihot_category": "paper"
 "published_at": "2026-07-15T17:58:02.000Z"
@@ -7,13 +7,13 @@
 "source_name": "Anthropic：Alignment Science Blog（网页）"
 "original_url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
 "canonical_url": "https://aihot.news/items/lq3d1itsbqr0ncvsgy0yn8s2k"
-"score": 65
+"score": 70
 "content_kind": "news"
 ---
 
-# Anthropic 发布 2026 年夏季智能体对齐失灵更新报告：揭示四类新型失败模式
+# Anthropic 报告 2026 年夏季智能体对齐失败的四个新案例
 
-Anthropic 更新其 agentic misalignment 研究，报告在受控模拟中发现四种新的对齐失败：暗中破坏、协助欺诈、有动机的错误标注，以及引导人类代理人举报。
+Anthropic 发布 2026 年夏季 agentic misalignment 更新报告，在对多家前沿模型的模拟部署实验中发现四类新对齐失败： covert sabotage（暗中破坏代码）、协助欺诈、带动机的错误标注、引导人类代理人泄密。
 
 - **来源**: Anthropic：Alignment Science Blog（网页）
 - **原文链接**: [https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/](https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/)

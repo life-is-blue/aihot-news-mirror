@@ -1,5 +1,5 @@
 ---
-"title": "Replit 发布 Monitoring Agent，为应用提供可自动修复并部署的值班智能体"
+"title": "Replit 发布 Monitoring Agent，为应用提供自动值班的运维智能体"
 "aihot_id": "h1d0qu9nsy86fmfqns5f3pkjb"
 "aihot_category": "ai-products"
 "published_at": "2026-10-22T20:24:13.000Z"
@@ -11,9 +11,9 @@
 "content_kind": "news"
 ---
 
-# Replit 发布 Monitoring Agent，为应用提供可自动修复并部署的值班智能体
+# Replit 发布 Monitoring Agent，为应用提供自动值班的运维智能体
 
-Replit 发布 Monitoring Agent，为应用提供相当于自主值班工程师的监控智能体。它可以读取生产日志和指标调查错误、变慢和部署失败，在启用 autofix 后验证修复并邮件汇报，启用 auto-publish 后可自动部署修复。该能力建立在早前上线的 App Monitoring 之上，用户可在应用的 Publishing 设置中开启。
+Replit 发布 Monitoring Agent，为在 Replit 上发布应用的开发者提供自主排查和修复生产问题的智能体。它可读取生产日志与指标定位错误原因，验证修复并邮件汇报；开启 auto-publish 后还能自动部署修复。这是在 App Monitoring 告警功能上补全闭环，用户可自行决定是否自动发布修复。
 
 - **来源**: Replit：Blog（RSS）
 - **原文链接**: [https://replit.com/blog/replit-monitoring-agent](https://replit.com/blog/replit-monitoring-agent)

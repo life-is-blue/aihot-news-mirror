@@ -1,5 +1,5 @@
 ---
-"title": "Anthropic 提出无监督算法 ICM，在多项任务上匹敌甚至超越人类标注训练"
+"title": "Anthropic 提出无监督算法 ICM，可匹配甚至超越人工监督训练"
 "aihot_id": "ob15rh758b5krupo82xfq8qx2"
 "aihot_category": "paper"
 "published_at": "2025-06-01T07:00:00.000Z"
@@ -11,9 +11,9 @@
 "content_kind": "news"
 ---
 
-# Anthropic 提出无监督算法 ICM，在多项任务上匹敌甚至超越人类标注训练
+# Anthropic 提出无监督算法 ICM，可匹配甚至超越人工监督训练
 
-Anthropic 在 Alignment Science Blog 发布无监督算法 Internal Coherence Maximization（ICM），仅用模型自身标注数据激发预训练模型潜在能力。
+Anthropic 团队发布无监督算法 Internal Coherence Maximization（ICM），仅用模型自身生成的标签微调预训练模型来引出其潜在能力，无需外部人工标注。
 
 - **来源**: Anthropic：Alignment Science Blog（网页）
 - **原文链接**: [https://alignment.anthropic.com/2025/unsupervised-elicitation/](https://alignment.anthropic.com/2025/unsupervised-elicitation/)

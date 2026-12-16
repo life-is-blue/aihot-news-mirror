@@ -7,7 +7,7 @@
 "source_name": "Anthropic：Alignment Science Blog（网页）"
 "original_url": "https://alignment.anthropic.com/2026/automated-alignment-researchers/"
 "canonical_url": "https://aihot.news/items/q2zq9idepdjz7to5631jlh0xp"
-"score": 70
+"score": 64
 "content_kind": "news"
 ---
 
