@@ -4,7 +4,7 @@
 "aihot_category": "industry"
 "published_at": "2026-05-04T15:00:00.000Z"
 "discovered_at": "2026-05-04T15:00:00.000Z"
-"source_name": "Sierra：Blog（RSS）"
+"source_name": "Sierra：Blog"
 "original_url": "https://sierra.ai/blog/better-customer-experiences-built-on-sierra"
 "canonical_url": "https://aihot.news/items/cms3drmvx0b2wro3fonbtzsye"
 "score": 60
@@ -15,6 +15,6 @@
 
 Sierra 从新老投资者处筹集 9.5 亿美元，估值超过 150 亿美元。资金将用于构建基于 AI 的客户体验平台。
 
-- **来源**: Sierra：Blog（RSS）
+- **来源**: Sierra：Blog
 - **原文链接**: [https://sierra.ai/blog/better-customer-experiences-built-on-sierra](https://sierra.ai/blog/better-customer-experiences-built-on-sierra)
 - **AIHOT 链接**: [https://aihot.news/items/cms3drmvx0b2wro3fonbtzsye](https://aihot.news/items/cms3drmvx0b2wro3fonbtzsye)

@@ -4,7 +4,7 @@
 "aihot_category": "industry"
 "published_at": "2026-10-06T17:32:00.000Z"
 "discovered_at": "2026-10-06T18:06:33.237Z"
-"source_name": "Sierra：Blog（RSS）"
+"source_name": "Sierra：Blog"
 "original_url": "https://sierra.ai/blog/introducing-personal-agent-protocol"
 "canonical_url": "https://aihot.news/items/ktjti7hbm1gor33jpoc6ghili"
 "score": 62
@@ -15,6 +15,6 @@
 
 Sierra 与 Meta 联合 Genesys、Instinct、Rocket、Shopify、Stripe、Walmart 等伙伴宣布开发 Personal Agent Protocol，一个定义个人 AI 智能体如何与企业交互的开放标准，任何人都可实现。
 
-- **来源**: Sierra：Blog（RSS）
+- **来源**: Sierra：Blog
 - **原文链接**: [https://sierra.ai/blog/introducing-personal-agent-protocol](https://sierra.ai/blog/introducing-personal-agent-protocol)
 - **AIHOT 链接**: [https://aihot.news/items/ktjti7hbm1gor33jpoc6ghili](https://aihot.news/items/ktjti7hbm1gor33jpoc6ghili)
