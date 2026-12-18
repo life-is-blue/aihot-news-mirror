@@ -1,8 +1,8 @@
 {
-  "cursor": "ax1.eyJrIjoic3luYyIsImUiOiJzaWhVRzBPUyIsInciOjEwMzUxLCJmIjoiZGVmYXVsdCJ9",
-  "lastSyncAt": "2026-12-17T22:58:07.975Z",
-  "totalItems": 5440,
+  "cursor": "ax1.eyJrIjoic3luYyIsImUiOiJzaWhVRzBPUyIsInciOjEwMzU2LCJmIjoiZGVmYXVsdCJ9",
+  "lastSyncAt": "2026-12-18T02:03:31.907Z",
+  "totalItems": 5443,
   "lastMode": "changes",
-  "etag": "W/\"v1-changes-e46144de727ad8d9\"",
-  "endpoint": "/api/v1/selected/changes?cursor=ax1.eyJrIjoic3luYyIsImUiOiJzaWhVRzBPUyIsInciOjEwMzQ4LCJmIjoiZGVmYXVsdCJ9&limit=100"
+  "etag": "W/\"v1-changes-b90375ca7286440b\"",
+  "endpoint": "/api/v1/selected/changes?cursor=ax1.eyJrIjoic3luYyIsImUiOiJzaWhVRzBPUyIsInciOjEwMzUxLCJmIjoiZGVmYXVsdCJ9&limit=100"
 }
