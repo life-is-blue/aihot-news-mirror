@@ -1,5 +1,5 @@
 ---
-"title": "OpenAI 宣布 ChatGPT 现在能看、能听、能说"
+"title": "OpenAI 开始在 ChatGPT 中推出语音和图像能力"
 "aihot_id": "b3f0j0h8x9p3o4ot51evzvuad"
 "aihot_category": "ai-products"
 "published_at": "2023-09-25T07:00:00.000Z"
@@ -7,13 +7,13 @@
 "source_name": "OpenAI 官网动态"
 "original_url": "https://openai.com/index/chatgpt-can-now-see-hear-and-speak"
 "canonical_url": "https://aihot.news/items/b3f0j0h8x9p3o4ot51evzvuad"
-"score": 80
+"score": 82
 "content_kind": "news"
 ---
 
-# OpenAI 宣布 ChatGPT 现在能看、能听、能说
+# OpenAI 开始在 ChatGPT 中推出语音和图像能力
 
-OpenAI 宣布 ChatGPT 新增看、听、说能力。用户可向 ChatGPT 展示图像并进行对话讨论，也可用语音与它交流。
+OpenAI 宣布开始在 ChatGPT 中推出新的语音和图像能力，用户可以与 ChatGPT 进行语音对话，或向其展示正在谈论的内容。官方表示这带来了一种更直观的新型交互界面。
 
 - **来源**: OpenAI 官网动态
 - **原文链接**: [https://openai.com/index/chatgpt-can-now-see-hear-and-speak](https://openai.com/index/chatgpt-can-now-see-hear-and-speak)
