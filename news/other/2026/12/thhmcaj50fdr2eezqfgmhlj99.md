@@ -1,0 +1,21 @@
+---
+"title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争"
+"aihot_id": "thhmcaj50fdr2eezqfgmhlj99"
+"aihot_category": "opinion"
+"published_at": "2026-12-22T15:00:00.000Z"
+"discovered_at": "2026-12-22T15:23:03.366Z"
+"source_name": "TechCrunch：AI（RSS）"
+"original_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-\
+  next-crypto-war/"
+"canonical_url": "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99"
+"score": 76
+"content_kind": "news"
+---
+
+# AI 破解椭圆曲线加密引发新一场“密码战争”之争
+
+TechCrunch 梳理近期围绕 AI 与加密的争端：12 月 2 日美国国家安全局（NSA）发布警报称 AI 算法可解复杂数学问题，12 月 5 日 OpenAI 与 Anthropic 联合声明称前沿模型发现了椭圆曲线加密（被 Bitcoin 等广泛使用）的未知弱点，随后两家在 NSA 推动下于 12 月 8 日限制模型用于加密分析。此举引发密码学界反弹，近 300 名密码学家联名致信要求撤回限制，批评者认为相关限制将削弱公开的加密研究，并指出 NSA 借此获得国会额外 20 亿美元预算。
+
+- **来源**: TechCrunch：AI（RSS）
+- **原文链接**: [https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/)
+- **AIHOT 链接**: [https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99](https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99)
