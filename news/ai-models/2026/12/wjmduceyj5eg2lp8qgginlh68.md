@@ -1,5 +1,5 @@
 ---
-"title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制"
+"title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，并评 Anthropic 新使用限制"
 "aihot_id": "wjmduceyj5eg2lp8qgginlh68"
 "aihot_category": "ai-models"
 "published_at": "2026-12-21T23:47:39.000Z"
@@ -7,13 +7,13 @@
 "source_name": "Simon Willison 博客"
 "original_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
 "canonical_url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68"
-"score": 77
+"score": 79
 "content_kind": "news"
 ---
 
-# Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制
+# Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，并评 Anthropic 新使用限制
 
-Simon Willison 实测 Anthropic 发布的 Claude Sonnet 5.6 与 Claude Opus 5.6，价格与前任持平，订阅用户假期获 2x 用量上限和一次免费重置。
+Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，价格与前代持平，订阅用户假期内获 2x 用量上限和一次免费重置。
 
 - **来源**: Simon Willison 博客
 - **原文链接**: [https://simonwillison.net/2026/Dec/21/claude-5-6/](https://simonwillison.net/2026/Dec/21/claude-5-6/)
