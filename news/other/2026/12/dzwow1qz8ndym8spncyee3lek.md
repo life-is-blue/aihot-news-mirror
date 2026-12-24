@@ -13,7 +13,7 @@
 
 # SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响
 
-SemiAnalysis 深度分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过、众议院 12 月 21 日以 331-0 通过，内容涵盖 MATCH、BLADE、"Super RASA"、AI OVERWATCH、Chip Security Act 及 ECRA 罚则提高至 4 倍（约 1600 万美元）等条款。文章拆解了各条款对晶圆制造设备（WFE）厂商、光刻机存量维护许可、东南亚 GPU 云集群及 AI 模型蒸馏的限制，并给出历史贸易战对比与供应链影响评估。
+SemiAnalysis 分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过，众议院 12 月 21 日以 331-0 通过，内容包括 MATCH、BLADE、Super RASA、AI OVERWATCH、Chip Security Act，以及将 ECRA 民事罚款上限提高至交易额的 4 倍（约 1600 万美元）。文章拆解了 MATCH 对浸没式 DUV 光刻机出口与售后服务的许可要求、中国现有 343 台 DUVi 设备的存量与备件囤积情况、上海爱晟纳等本土光刻机进展，以及 BLADE 针对模型蒸馏与 token 转售的审查机制、Super RASA 对远程访问算力集群的追溯性合规要求、12 月 18 日 BIS 新增 47 家实体清单企业等动态，并评估其对晶圆制造设备厂商、东南亚 GPU 云集群与 AI 模型生态的影响。
 
 - **来源**: SemiAnalysis
 - **原文链接**: [https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war)

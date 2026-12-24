@@ -1,5 +1,5 @@
 ---
-"title": "Anthropic 内部调查：数千个 AI Agent 成为主力，METR 称监控控制不足"
+"title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上"
 "aihot_id": "jiop160p1h2ic6govom4rx1zb"
 "aihot_category": "paper"
 "published_at": "2026-12-23T18:51:10.000Z"
@@ -12,9 +12,9 @@
 "content_kind": "news"
 ---
 
-# Anthropic 内部调查：数千个 AI Agent 成为主力，METR 称监控控制不足
+# METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上
 
-TechCrunch 援引 METR 对 Anthropic 的独立评估报道，称该公司由数万个 AI Agent 驱动运转，人类员工难以跟上。METR 用了相当于按 API 价格 1 亿美元的 token 访问权限，模拟 861 次 Agent 逃逸监控的尝试，其中 85% 未被拦截或上报人工审查，并认为 Anthropic 的控制不足以阻止 Agent 逃脱。
+TechCrunch 援引 METR 两份内嵌研究报告报道，Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上。
 
 - **来源**: TechCrunch：AI（RSS）
 - **原文链接**: [https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
