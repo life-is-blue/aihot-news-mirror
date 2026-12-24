@@ -1,5 +1,5 @@
 ---
-"title": "一个让 AI 每天主动推荐认知盲区知识的 Prompt，附最近发展区改进版"
+"title": "卡兹克分享连用20天的Prompt，让AI每天主动打破认知盲区"
 "aihot_id": "jzjmu5xncf40cbpawy9egdkuj"
 "aihot_category": "tip"
 "published_at": "2026-12-22T23:56:00.000Z"
@@ -7,13 +7,13 @@
 "source_name": "公众号：数字生命卡兹克"
 "original_url": "https://mp.weixin.qq.com/s/afNjkHJ3AQbKXQ2EzngMvw"
 "canonical_url": "https://aihot.news/items/jzjmu5xncf40cbpawy9egdkuj"
-"score": 65
+"score": 70
 "content_kind": "news"
 ---
 
-# 一个让 AI 每天主动推荐认知盲区知识的 Prompt，附最近发展区改进版
+# 卡兹克分享连用20天的Prompt，让AI每天主动打破认知盲区
 
-自媒体作者分享自己连用 20 天的 Prompt，让 ChatGPT 每天定时推送一篇拓展认知的文章。方法源自万维钢的访谈思路，作者结合维果茨基「最近发展区」理论做了改进，要求内容处在有挑战但经引导能理解的范围内，并附可核实参考来源、防重复和三道检验题。
+自媒体作者分享一个让AI每天推送一篇拓展认知文章的Prompt，思路源自万维钢让Claude每天讲他不知道的事的做法，并引入维果茨基最近发展区（ZPD）理论控制学习难度。
 
 - **来源**: 公众号：数字生命卡兹克
 - **原文链接**: [https://mp.weixin.qq.com/s/afNjkHJ3AQbKXQ2EzngMvw](https://mp.weixin.qq.com/s/afNjkHJ3AQbKXQ2EzngMvw)
