@@ -1,7 +1,8 @@
+import { DEFAULT_BASE_URL } from "./client";
 import { Syncer } from "./syncer";
 
 async function main() {
-  const baseUrl = process.env.AIHOT_BASE_URL || "https://aihot.virxact.com";
+  const baseUrl = process.env.AIHOT_BASE_URL || DEFAULT_BASE_URL;
   const actorId = process.env.AIHOT_ACTOR_ID;
   const rootDir = process.cwd();
 

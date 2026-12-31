@@ -1,3 +1,5 @@
+export const DEFAULT_BASE_URL = "https://aihot.news";
+
 export interface ClientOptions {
   baseUrl?: string;
   maxRetries?: number;
@@ -18,7 +20,7 @@ export class AihotClient {
   private actorId?: string;
 
   constructor(options: ClientOptions = {}) {
-    this.baseUrl = (options.baseUrl || "https://aihot.virxact.com").replace(/\/$/, "");
+    this.baseUrl = (options.baseUrl || DEFAULT_BASE_URL).replace(/\/$/, "");
     this.maxRetries = options.maxRetries ?? 3;
     this.actorId = options.actorId;
   }
