@@ -4,7 +4,7 @@
 
 ## 1. 职责与定位
 
-`aihot-news-mirror` 是一个自动化维护的公开 Git 仓库，负责将 AIHOT (https://aihot.virxact.com) 官方精选新闻流转换为结构化、版本化、可审计的 Markdown 文档。
+`aihot-news-mirror` 是一个自动化维护的公开 Git 仓库，负责将 AIHOT (https://aihot.news) 官方精选新闻流转换为结构化、版本化、可审计的 Markdown 文档。
 
 - **解耦边界**：上游对接 AIHOT OpenAPI (`/api/v1/selected/snapshot` 与 `/api/v1/selected/changes`)；下游作为标准 Git 仓库供 `git-library` 等系统消费。
 - **协议隔离**：下游消费者仅需通过普通 Git clone / pull 获取 Markdown，无需感知 AIHOT 协议、Snapshot、Changes、Cursor 或 ETag。
@@ -42,7 +42,7 @@ published_at: "2025-09-30T17:13:47.000Z"
 discovered_at: "2025-09-30T17:13:47.000Z"
 source_name: "Sam Altman：Blog（RSS）"
 original_url: "https://blog.samaltman.com/sora-2"
-canonical_url: "https://aihot.virxact.com/items/cmnw1xr1o003zslc3y7ndvr9i"
+canonical_url: "https://aihot.news/items/cmnw1xr1o003zslc3y7ndvr9i"
 score: null
 content_kind: "news"
 ---
@@ -53,7 +53,7 @@ OpenAI发布Sora应用，集成Sora 2模型，支持快速创作、分享和观�
 
 - **来源**: Sam Altman：Blog（RSS）
 - **原文链接**: [https://blog.samaltman.com/sora-2](https://blog.samaltman.com/sora-2)
-- **AIHOT 链接**: [https://aihot.virxact.com/items/cmnw1xr1o003zslc3y7ndvr9i](https://aihot.virxact.com/items/cmnw1xr1o003zslc3y7ndvr9i)
+- **AIHOT 链接**: [https://aihot.news/items/cmnw1xr1o003zslc3y7ndvr9i](https://aihot.news/items/cmnw1xr1o003zslc3y7ndvr9i)
 ```
 
 ## 3. 同步、增量与原子回滚
@@ -67,4 +67,6 @@ OpenAI发布Sora应用，集成Sora 2模型，支持快速创作、分享和观�
 ## 4. 来源与授权声明
 
 - **代码授权**：本项目同步工具及测试源码采用 [MIT License](LICENSE)。
-- **数据与内容版权**：新闻标题、摘要、发布时间及原文链接均来源于 [AIHOT](https://aihot.virxact.com) 及其原始第三方来源。数据内容非 MIT 授权，个人非商用访问须遵守 [AIHOT 使用条款](https://aihot.virxact.com/terms) 与原权利人版权。
+- **数据与内容版权**：新闻标题、摘要、发布时间及原文链接均来源于 [AIHOT](https://aihot.news) 及其原始第三方来源。数据内容非 MIT 授权，个人非商用访问须遵守 [AIHOT 使用条款](https://aihot.news/terms) 与原权利人版权。
+
+根据 [AIHOT 官方 API 说明](https://aihot.news/openapi-v1.json)，公开镜像或批量公开再分发须事先获得书面授权。
